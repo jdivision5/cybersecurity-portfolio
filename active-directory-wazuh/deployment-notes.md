@@ -26,7 +26,7 @@ Wazuh agents were installed on three separate virtual machines.
 |---|---|---|
 | Domain Controller | Windows Server 2022 | Active Directory infrastructure |
 | Windows Client | Windows 10 | Domain-joined endpoint |
-| Linux Endpoint | Ubuntu Server | Linux endpoint monitoring |
+| Linux Endpoint | Ubuntu | Linux endpoint monitoring |
 
 Each endpoint runs a Wazuh agent configured to communicate with the centralized Wazuh manager.
 
